@@ -1,7 +1,7 @@
 import type { OpenSourceStop, Stop } from "./types.js";
 
 export const lineLead =
-  "Quatre arrêts en pro depuis 2024, et une ligne 2 pour l'open source, ouverte en 2020. Sous chaque arrêt, les correspondances : les technos du trajet.";
+  "Quatre arrêts en pro, et une ligne 2 pour l'open source, ouverte en 2020. Elle cumule plus de 400 étoiles sur GitHub. Sous chaque arrêt, les correspondances : les technos du trajet.";
 
 export const stops: Stop[] = [
   {
@@ -10,8 +10,8 @@ export const stops: Stop[] = [
     period: "2026",
     role: "développeur full-stack & consultant tech · freelance",
     summary: [
-      "CGénial Connect fait se rencontrer des profs et des entreprises. La migration vers Svelte 5 était à moitié faite quand je suis arrivé : ",
-      { mark: "je l'ai finie et mise en ligne sans couper le site" },
+      "CGénial Connect est la plateforme nationale qui met des milliers d'enseignants en lien avec des professionnels. J'ai repris la migration vers Svelte 5 à mi-chemin et je l'ai mise en ligne sans couper le site. Je m'occupe aussi du backend Symfony et des déploiements, et ",
+      { mark: "l'hébergement coûte dix fois moins cher qu'avant" },
       ".",
     ],
     stack: ["Svelte", "PHP", "Symfony", "MariaDB"],
@@ -23,9 +23,9 @@ export const stops: Stop[] = [
     period: "2025 – 2026",
     role: "CTO & développeur · freelance",
     summary: [
-      "Leur outil interne datait. ",
-      { mark: "Je l'ai refait en entier" },
-      " : une API en Go pour les flux logistiques, un back-office web, une appli mobile, et une doc pour que l'équipe s'en sorte sans moi.",
+      "J'ai audité leur outil interne, puis ",
+      { mark: "j'ai travaillé sur sa refonte" },
+      " : le backend, le site web et l'appli mobile.",
     ],
     stack: ["Go", "SvelteKit", "Flutter", "CI/CD"],
   },
@@ -34,9 +34,9 @@ export const stops: Stop[] = [
     period: "2024 – 2025",
     role: "développeur full-stack",
     summary: [
-      "De la vidéo à la demande sur ordi, téléphone et tablette. ",
-      { mark: "La qualité baisse toute seule quand la connexion rame" },
-      ", et les vidéos sont protégées par DRM.",
+      "Un service de vidéo à la demande que j'ai développé pour le web et le mobile. ",
+      { mark: "L'image s'adapte toute seule à la connexion" },
+      ", donc la lecture continue quand le réseau rame. Les vidéos sont protégées par DRM.",
     ],
     stack: ["Go", "SvelteKit", "Flutter", "HLS"],
   },
@@ -44,14 +44,13 @@ export const stops: Stop[] = [
     title: "OnGameCloud",
     href: "https://ongamecloud.com",
     period: "2024",
-    role: "cofondateur · architecte cloud & full-stack",
+    role: "cofondateur & directeur technique",
     summary: [
-      "Un hébergeur de serveurs Minecraft, Palworld, Rust et d'autres. On choisit son jeu, et ",
-      { mark: "le serveur tourne quelques secondes après" },
-      ".",
+      "Un hébergeur de serveurs Minecraft, Palworld, Rust et d'autres jeux. On choisissait son jeu et le serveur tournait quelques secondes après. ",
+      { mark: "J'ai tout construit et exploité de A à Z" },
+      " : les paiements, l'infra Docker, le site et l'appli mobile. Les joueurs l'ont noté 4,2/5 sur Trustpilot.",
     ],
-    stack: ["Go", "PostgreSQL", "Redis", "Docker"],
-    ongoing: true,
+    stack: ["Go", "SvelteKit", "Rust", "Docker"],
     note: "cofondé ↓",
   },
 ];
@@ -62,7 +61,8 @@ export const openSource: OpenSourceStop[] = [
     href: "https://compress.lol",
     period: "2025",
     role: "créateur",
-    summary: "Compresser une vidéo dans le navigateur, sans l'envoyer nulle part.",
+    summary:
+      "Compresser une vidéo dans le navigateur, sans l'envoyer nulle part. Plus de 2 000 personnes s'en servent chaque mois.",
     open: true,
     badge: "300+ étoiles",
   },
@@ -70,28 +70,29 @@ export const openSource: OpenSourceStop[] = [
     title: "Anclave",
     period: "2024",
     role: "architecte cloud",
-    summary: "Un collectif qui fabrique et partage des logiciels libres, dont compress.lol.",
+    summary:
+      "Le collectif derrière compress.lol. On y fait aussi zeste, pour le consentement aux cookies, et hangar, un stockage de fichiers compatible S3.",
     open: true,
   },
   {
     title: "Goscord",
     period: "2020 – 2024",
     role: "mainteneur principal",
-    summary: "Une boîte à outils en Go pour créer des bots Discord.",
+    summary: "Une bibliothèque Go pour créer des bots Discord, que j'ai maintenue pendant trois ans et demi.",
     open: false,
   },
   {
     title: "Virtual Royaume",
     period: "2020 – 2023",
     role: "dev & coordinateur",
-    summary: "Une communauté de devs bénévoles : API GraphQL, sites et bots.",
+    summary: "Je coordonnais une équipe de devs bénévoles et je relisais leur code : API GraphQL, sites et bots.",
     open: false,
   },
   {
     title: "MoonlyClient",
     period: "2021 – 2022",
     role: "ingénieur logiciel",
-    summary: "Un client Minecraft Bedrock amélioré, par rétro-ingénierie.",
+    summary: "Un client Minecraft Bedrock amélioré, fait par rétro-ingénierie.",
     open: false,
   },
 ];
