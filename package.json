@@ -19,15 +19,15 @@
     "format": "prettier --write ."
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.4",
-    "eslint": "^9.39.4",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-svelte": "^3.24.1",
-    "globals": "^16.5.0",
-    "prettier": "^3.8.3",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.3.0",
+    "eslint-plugin-svelte": "^3.25.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
     "prettier-plugin-svelte": "^4.2.0",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "typescript": "^6.0.0",
-    "typescript-eslint": "^8.72.1"
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0"
   }
 }
