@@ -14,7 +14,7 @@ export const stops: Stop[] = [
       { mark: "l'hébergement coûte dix fois moins cher qu'avant" },
       ".",
     ],
-    stack: ["Svelte", "PHP", "Symfony", "MariaDB"],
+    stack: ["SvelteKit", "TypeScript", "PHP", "Symfony", "MariaDB", "Docker", "CI/CD"],
     ongoing: true,
     note: "← toujours en cours",
   },
@@ -27,7 +27,7 @@ export const stops: Stop[] = [
       { mark: "j'ai travaillé sur sa refonte" },
       " : le backend, le site web et l'appli mobile.",
     ],
-    stack: ["Go", "SvelteKit", "Flutter", "CI/CD"],
+    stack: ["Go", "SvelteKit", "Flutter", "Docker", "CI/CD"],
   },
   {
     title: "Plateforme de streaming",
@@ -38,7 +38,7 @@ export const stops: Stop[] = [
       { mark: "L'image s'adapte toute seule à la connexion" },
       ", donc la lecture continue quand le réseau rame. Les vidéos sont protégées par DRM.",
     ],
-    stack: ["Go", "SvelteKit", "Flutter", "HLS"],
+    stack: ["Go", "SvelteKit", "Flutter", "PostgreSQL", "Prisma", "HLS", "DASH", "Widevine"],
   },
   {
     title: "OnGameCloud",
@@ -50,7 +50,7 @@ export const stops: Stop[] = [
       { mark: "J'ai tout construit et exploité de A à Z" },
       " : les paiements, l'infra Docker, le site et l'appli mobile. Les joueurs l'ont noté 4,2/5 sur Trustpilot.",
     ],
-    stack: ["Go", "SvelteKit", "Rust", "Docker"],
+    stack: ["Go", "SvelteKit", "Flutter", "Rust", "PostgreSQL", "Redis", "Docker"],
     note: "cofondé ↓",
   },
 ];
