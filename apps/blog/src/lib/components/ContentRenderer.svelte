@@ -42,7 +42,7 @@
 
 {#snippet content(children: ContentNode[])}
   {#each children as node, index (index)}
-    {@const figure = figureImage(node)}
+    {const figure = $derived(figureImage(node))}
 
     {#if figure}
       <figure class={figureClasses}>
@@ -71,7 +71,7 @@
     {:else if node.kind === "rule"}
       <hr class={ruleClasses} />
     {:else if node.kind === "heading"}
-      {@const heading = splitStepNumber(node.children, node.level)}
+      {const heading = $derived(splitStepNumber(node.children, node.level))}
 
       <svelte:element this={headingTag(node.level)} id={node.id} class={headingClasses[node.level]}>
         {#if node.level === 1}
