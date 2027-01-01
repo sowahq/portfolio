@@ -13,8 +13,8 @@
       <h1 class="my-5 text-[clamp(52px,7.4vw,104px)] leading-[0.92] tracking-[-0.05em]">Mathis Lutic</h1>
 
       <p class="mb-7 max-w-[33em] text-xl leading-normal text-ink">
-        Je code depuis 2016, et je suis freelance à Lille. Je fais des <mark>applis web et mobiles</mark> pour des PME, des
-        start-ups et des assos, et je reprends celles qui sont restées à quai.
+        Je code depuis 2016, et je suis freelance à Lille. Je construis des <mark>applis web et mobiles</mark> pour des PME,
+        des start-ups et des assos, et je reprends celles qui sont restées à quai.
       </p>
 
       <div class="flex flex-wrap items-center gap-x-5.5 gap-y-4">

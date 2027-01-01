@@ -17,7 +17,7 @@ export const missions: Mission[] = [
     kind: "correspondance",
     title: "la reprise d'un projet",
     description:
-      "Un projet commencé par quelqu'un d'autre, à moitié fini ou bloqué. Je monte à bord, je ne casse rien de ce qui roule, et je l'amène au terminus.",
+      "Un projet commencé par quelqu'un d'autre, à moitié fini ou bloqué. Je monte à bord, je ne casse rien de ce qui roule, et je l'amène au terminus. C'est ce que j'ai fait pour la Fondation CGénial.",
     from: "un projet bloqué",
     to: "livré",
     tilt: 1.5,

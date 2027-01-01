@@ -15,8 +15,8 @@
         </h2>
 
         <p class="mt-5.5 mb-7 max-w-[30em] text-lg">
-          Dites-moi en quelques lignes ce que vous voulez faire, ou ce qui bloque. Je vous réponds avec ce que j'en
-          pense et comment je m'y prendrais.
+          Dites-moi en quelques lignes ce que vous voulez faire, ou ce qui bloque. Je vous réponds ce que j'en pense et
+          comment je m'y prendrais. Je suis à Lille, et je travaille à distance ou sur site.
         </p>
 
         <div class="flex flex-wrap items-center gap-x-5.5 gap-y-4">
@@ -24,7 +24,7 @@
           <a class="btn btn-ghost" href={links.linkedin}>LinkedIn</a>
         </div>
 
-        <small class="mt-5.5 block text-[15px] text-muted">Un poste en CDI ? J'étudie ça au cas par cas.</small>
+        <small class="mt-5.5 block text-[15px] text-muted">Un poste en CDI ? Ça se discute aussi, écrivez-moi.</small>
       </div>
 
       <div
